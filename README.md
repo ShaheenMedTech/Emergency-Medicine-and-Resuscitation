@@ -8,7 +8,7 @@
 
 **First Edition • 2026**
 
-<img src="Cover/front-cover.png" alt="Emergency Medicine & Resuscitation" width="620">
+<img src="./Cover/front-cover.png" alt="Emergency Medicine & Resuscitation" width="620">
 
 <p>
   <img src="https://img.shields.io/badge/Edition-First%20Edition%202026-1f3a5f" alt="Edition">
