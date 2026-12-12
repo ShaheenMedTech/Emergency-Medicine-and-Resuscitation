@@ -82,7 +82,6 @@ The reference is built around five core principles:
 | **Clinical Pearls & Pitfalls** | Emphasize high-risk errors and important bedside lessons |
 | **Disposition Guidance** | Support decisions regarding ICU, ward admission, observation, or discharge |
 
-The original book explicitly describes these elements as central to its philosophy and structure. fileciteturn14file4L234-L249
 
 ---
 
@@ -126,7 +125,7 @@ Use it to:
 - Review diagnostic differentiators.
 - Identify critical pitfalls before they become clinical errors.
 
-The introduction emphasizes rapid consumption, sequential algorithms, pharmacotherapy checklists, critical pitfalls, and disposition guidance as the principal design philosophy of the book. fileciteturn14file4L227-L256
+
 
 ---
 
