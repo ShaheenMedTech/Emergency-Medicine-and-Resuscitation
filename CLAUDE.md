@@ -2,7 +2,7 @@
 
 Open-source rapid-access clinical reference book by Dr. Shaheen Salih Abdalaziz Ahmed, First Edition 2026. Eleven organ-system/trauma sections: algorithms, diagnostic hallmarks, pharmacotherapy checklists, pearls, pitfalls.
 Remote: `ShaheenMedTech/Emergency-Medicine-and-Resuscitation`, branch `main`.
-(`../Emergency---Medicine---and---Resuscitation` is an older copy on the old account — don't edit it.)
+(An older copy is archived in `../_archive-old-account/` — don't edit it.)
 
 ## Layout
 - `DOCX/Emergency_Medicine_and_Resuscitation.docx` — the editable master manuscript.
