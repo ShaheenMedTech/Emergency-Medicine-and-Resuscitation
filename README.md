@@ -24,6 +24,12 @@
 > [!WARNING]
 > **Educational reference for trained clinicians.** It does not replace local protocols, specialist consultation, or clinical judgment. Verify every dose and procedure against current guidance before patient care. See the full [Disclaimer](#disclaimer).
 
+> [!IMPORTANT]
+> **Known errors in the current PDF.** A corrected PDF is in preparation. Until then:
+> - **IV N-acetylcysteine, Bag 3 (Section 07 of the PDF):** "1000 mL 5 Dextrose" should read "1000 mL **5%** Dextrose".
+> - **Pediatric endotracheal tube size and depth (Section 10):** the formulas are not readable. Use the [DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx) or your local reference.
+> - **Rumack-Matthew nomogram (Section 07 of the PDF):** the drawing is not usable for clinical decisions. Use a validated nomogram.
+
 ---
 
 ## About the Book
