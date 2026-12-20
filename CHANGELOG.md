@@ -12,6 +12,8 @@
 - Corrected a missing percent sign in the IV N-acetylcysteine protocol: Bag 3 now reads "5% Dextrose", matching Bags 1 and 2.
 - Replaced the unreadable Rumack-Matthew drawing with its stated treatment line (150 µg/mL at 4 hours).
 - Retitled the incomplete "Septic Arthritis vs. Gout / Pseudogout" table to "Septic Arthritis", because it has no gout column.
+- Converted 55 text-drawn boxes and tables to Word tables in the book's existing table style, with their wording unchanged.
+- Restored a missing closing bracket in the RUSH exam table.
 - No dose amounts, threshold values, or algorithm steps were changed.
 
 ### To verify
