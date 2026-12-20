@@ -17,7 +17,12 @@
   <img src="https://img.shields.io/badge/Format-PDF%20%7C%20DOCX-16a34a" alt="Formats">
 </p>
 
+**[Download the PDF](PDF/Emergency_Medicine_and_Resuscitation.pdf)** (217 pages, 6.2 MB) • **[Editable DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx)** • **[Report an error](https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation/issues)**
+
 </div>
+
+> [!WARNING]
+> **Educational reference for trained clinicians.** It does not replace local protocols, specialist consultation, or clinical judgment. Verify every dose and procedure against current guidance before patient care. See the full [Disclaimer](#disclaimer).
 
 ---
 
@@ -57,7 +62,7 @@ Acute kidney injury, emergency dialysis indications, severe hyperkalemia, hypona
 DKA/HHS, thyroid storm, myxedema coma, adrenal crisis, and selected toxicological emergencies including acetaminophen and salicylate poisoning.
 
 ### 08 — Toxicological Emergencies
-Sedative-hypnotic and opioid overdose, toxic alcohols and glycols, toxidromes, TCA cardiotoxicity, calcium-channel and beta-blocker toxicity, toxic gas inhalation, and cyanide poisoning.
+Sedative-hypnotic and opioid overdose, toxic alcohols and glycols, toxidromes, TCA cardiotoxicity, calcium-channel and beta-blocker toxicity, toxic gas inhalation, and cyanide poisoning. Acetaminophen and salicylate poisoning are covered in Section 07.
 
 ### 09 — Environmental & Thermal Emergencies
 Heat stroke, accidental hypothermia, drowning and submersion injury, electrical and lightning injuries, and blast-related emergencies.
@@ -67,6 +72,11 @@ Major trauma primary survey, <C>ABCDE, eFAST, life-threatening thoracic injury, 
 
 ### 11 — Orthopaedic & Musculoskeletal Emergencies
 Acute compartment syndrome, septic arthritis, crystal arthropathy, joint dislocations, high-yield fractures, open fractures, and mangled-extremity assessment.
+
+### Appendices
+- **Critical Pearls & Fatal Pitfalls** — high-risk errors in emergency resuscitation.
+- **ED Disposition & Risk Stratification Guide** — ICU, ward/step-down, or safe discharge.
+- **Drug Cheat-Sheet** — antidotes and toxicology-related therapies.
 
 ---
 
@@ -82,23 +92,16 @@ The reference is built around five core principles:
 | **Clinical Pearls & Pitfalls** | Emphasize high-risk errors and important bedside lessons |
 | **Disposition Guidance** | Support decisions regarding ICU, ward admission, observation, or discharge |
 
-
 ---
 
 ## Book Files
 
 | Resource | Description |
 |---|---|
-| 📕 **PDF** | Professionally formatted reading / printing edition |
-| 📝 **DOCX** | Editable source document |
-| 🎨 **Cover** | Front and back cover artwork |
-| 📋 **CHANGELOG** | Edition and revision history |
-
-### Download
-
-**[Open the PDF](PDF/Emergency_Medicine_and_Resuscitation.pdf)**
-
-**[Open the editable DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx)**
+| 📕 **[PDF](PDF/Emergency_Medicine_and_Resuscitation.pdf)** | Professionally formatted reading / printing edition |
+| 📝 **[DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx)** | Editable source document |
+| 🎨 **[Cover](Cover/)** | Front and back cover artwork |
+| 📋 **[CHANGELOG](CHANGELOG.md)** | Edition and revision history |
 
 ---
 
@@ -125,7 +128,25 @@ Use it to:
 - Review diagnostic differentiators.
 - Identify critical pitfalls before they become clinical errors.
 
+---
 
+## Guidelines and Sources
+
+The book refers by name to the following guidelines, trials, and decision rules:
+
+- **Trauma:** ATLS (10th edition), CRASH-2, NEXUS, Canadian C-Spine Rule
+- **Resuscitation and critical care:** ACLS, ARDSNet
+- **Renal, hepatobiliary, and infection:** KDIGO, Tokyo Guidelines, ATS/IDSA pneumonia severity criteria
+
+This edition does not include a full reference list. Except for ATLS, guideline editions are not stated, so check the current version of each source.
+
+---
+
+## Reporting Errors
+
+Found a possible clinical or typographical error? Please [open an issue](https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation/issues) with the section and page number, the text in question, and a supporting source for clinical corrections.
+
+Issues are public: **do not include patient-identifiable information.**
 
 ---
 
@@ -142,7 +163,17 @@ Clinical guidelines, medication recommendations, doses, and procedures may chang
 **Emergency Medicine & Resuscitation**  
 **First Edition — 2026**
 
-© 2026 Dr. Shaheen Salih Abdalaziz Ahmed. All rights reserved.
+### Suggested Citation
+
+> Ahmed SSA. *Emergency Medicine & Resuscitation: A Comprehensive Rapid-Access Clinical Reference*. 1st ed. 2026. https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation
+
+---
+
+## License
+
+© 2026 Dr. Shaheen Salih Abdalaziz Ahmed. **All rights reserved.**
+
+The files are free to view here, but this is not an open-source license. Reasonable personal educational use and quotation with attribution are permitted. Any other reproduction, distribution, modification, or commercial use requires the author's prior written permission. See [LICENSE](LICENSE) for the governing terms.
 
 ---
 
