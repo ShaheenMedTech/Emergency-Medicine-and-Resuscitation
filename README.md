@@ -59,10 +59,10 @@ GI bleeding, acute abdomen, peritonitis, appendicitis, biliary emergencies, panc
 Acute kidney injury, emergency dialysis indications, severe hyperkalemia, hyponatremia, calcium/magnesium emergencies, urinary obstruction, testicular torsion, epididymitis, and Fournier gangrene.
 
 ### 07 — Endocrine & Metabolic Emergencies
-DKA/HHS, thyroid storm, myxedema coma, adrenal crisis, and selected toxicological emergencies including acetaminophen and salicylate poisoning.
+DKA/HHS, thyroid storm, myxedema coma, and adrenal crisis.
 
 ### 08 — Toxicological Emergencies
-Sedative-hypnotic and opioid overdose, toxic alcohols and glycols, toxidromes, TCA cardiotoxicity, calcium-channel and beta-blocker toxicity, toxic gas inhalation, and cyanide poisoning. Acetaminophen and salicylate poisoning are covered in Section 07.
+Acetaminophen and salicylate poisoning, sedative-hypnotic and opioid overdose, toxic alcohols and glycols, toxidromes, TCA cardiotoxicity, calcium-channel and beta-blocker toxicity, toxic gas inhalation, and cyanide poisoning. In the current PDF, acetaminophen and salicylate poisoning still appear in Section 07.
 
 ### 09 — Environmental & Thermal Emergencies
 Heat stroke, accidental hypothermia, drowning and submersion injury, electrical and lightning injuries, and blast-related emergencies.
