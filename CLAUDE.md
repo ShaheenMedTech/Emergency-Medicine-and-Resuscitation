@@ -1,6 +1,6 @@
 # CLAUDE.md — Emergency Medicine & Resuscitation (book)
 
-Open-source rapid-access clinical reference book by Dr. Shaheen Salih Abdalaziz Ahmed, First Edition 2026. Eleven organ-system/trauma sections: algorithms, diagnostic hallmarks, pharmacotherapy checklists, pearls, pitfalls.
+Rapid-access clinical reference book (public repo, all rights reserved; see `LICENSE`) by Dr. Shaheen Salih Abdalaziz Ahmed, First Edition 2026. Eleven organ-system/trauma sections: algorithms, diagnostic hallmarks, pharmacotherapy checklists, pearls, pitfalls.
 Remote: `ShaheenMedTech/Emergency-Medicine-and-Resuscitation`, branch `main`.
 (An older copy is archived in `../_archive-old-account/` — don't edit it.)
 
