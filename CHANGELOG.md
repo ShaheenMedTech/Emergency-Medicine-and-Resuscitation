@@ -14,6 +14,8 @@
 - Retitled the incomplete "Septic Arthritis vs. Gout / Pseudogout" table to "Septic Arthritis", because it has no gout column.
 - Converted 55 text-drawn boxes and tables to Word tables in the book's existing table style, with their wording unchanged.
 - Restored a missing closing bracket in the RUSH exam table.
+- Completed seven words or phrases that had been cut short to fit the text-drawn boxes, such as "reflx" to "reflex".
+- Retitled the heat stroke comparison table to "Exertional vs. Classic Heat Stroke", matching its columns.
 - No dose amounts, threshold values, or algorithm steps were changed.
 
 ### To verify
