@@ -8,7 +8,17 @@
 - Added "About the Author" and labelled the appendices A to C in their existing order.
 - Completed the Clinical Focus lists in Sections 02 and 11, and removed two stray lines in Section 02.
 - Removed the contents entry for a standalone anaphylaxis chapter, which is not yet written.
-- No doses, thresholds, or algorithm steps were changed.
+- Converted raw LaTeX markers to readable symbols in 328 paragraphs, such as ≥, ≤, °, D50W, and Na⁺, including the pediatric endotracheal tube formulas.
+- Corrected a missing percent sign in the IV N-acetylcysteine protocol: Bag 3 now reads "5% Dextrose", matching Bags 1 and 2.
+- Replaced the unreadable Rumack-Matthew drawing with its stated treatment line (150 µg/mL at 4 hours).
+- Retitled the incomplete "Septic Arthritis vs. Gout / Pseudogout" table to "Septic Arthritis", because it has no gout column.
+- No dose amounts, threshold values, or algorithm steps were changed.
+
+### To verify
+
+- TODO(verify): redraw the Rumack-Matthew nomogram from a source named by the author.
+- TODO(verify): add gout/pseudogout comparison values from a source named by the author.
+- TODO(verify): name the source for the pediatric endotracheal tube size and depth formulas.
 
 ## 2026 — First Edition
 
