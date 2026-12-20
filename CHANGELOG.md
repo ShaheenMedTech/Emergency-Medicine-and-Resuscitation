@@ -16,6 +16,7 @@
 - Restored a missing closing bracket in the RUSH exam table.
 - Completed seven words or phrases that had been cut short to fit the text-drawn boxes, such as "reflx" to "reflex".
 - Retitled the heat stroke comparison table to "Exertional vs. Classic Heat Stroke", matching its columns.
+- Converted 20 of the 33 text-drawn flowcharts to Word tables, with their wording unchanged. The other 13 await author review.
 - No dose amounts, threshold values, or algorithm steps were changed.
 
 ### To verify
@@ -23,6 +24,8 @@
 - TODO(verify): redraw the Rumack-Matthew nomogram from a source named by the author.
 - TODO(verify): add gout/pseudogout comparison values from a source named by the author.
 - TODO(verify): name the source for the pediatric endotracheal tube size and depth formulas.
+- TODO(verify): Canadian C-Spine Rule flowchart, whether one low-risk criterion is enough to proceed to neck rotation (Stiell et al., JAMA 2001).
+- TODO(verify): King's College Criteria flowchart, the arterial lactate thresholds at 4 h and 12 h, and their source.
 
 ## 2026 — First Edition
 
