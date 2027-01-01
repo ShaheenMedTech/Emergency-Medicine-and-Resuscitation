@@ -64,16 +64,24 @@
 **Needle decompression** — to match Section 10 of this book.
 - Section 03 minimum needle length: 7–8 cm (was 4.5–7 cm).
 
+**King's College Criteria, arterial lactate** — source: Bernal et al., Lancet 2002;359:558–563.
+- > 3.5 mmol/L after early resuscitation (about 4 h): strongly consider listing (was > 3.0). > 3.0 mmol/L after full fluid resuscitation (about 12 h): list (was > 2.3).
+
+**Acetaminophen nomogram** — source: Dart et al., JAMA Netw Open 2023;6(8):e2327739.
+- Treatment line confirmed. Added the high-risk line, 300 µg/mL at 4 h.
+
+**Pediatric endotracheal tubes** — sources: Duracher et al., Paediatr Anaesth 2008;18:113–118 (cuffed); Cole 1957 (uncuffed).
+- Formulas unchanged. Added "age > 1 year".
+
+**Septic arthritis vs. gout vs. pseudogout** — sources: Becker et al., Am Fam Physician 2016;94:810–816; University of Maryland joint fluid table; AMBOSS.
+- Added gout and pseudogout columns, and a caution that crystals do not exclude infection. The septic arthritis column is unchanged.
+
 **Hyperbaric oxygen in pregnancy** — source: CDC clinical guidance for carbon monoxide poisoning; the 15% figure is from secondary references.
 - Consult in all cases, especially COHb > 15%, symptoms, or fetal distress (was COHb > 15% only).
 
 ### To verify
 
 - TODO(verify): author review of the 38 new figures and their labels.
-- TODO(verify): the redrawn acetaminophen nomogram uses the line stated in the book (150 µg/mL at 4 h), halving every 4 h; name its source.
-- TODO(verify): add gout/pseudogout comparison values from a source named by the author.
-- TODO(verify): name the source for the pediatric endotracheal tube size and depth formulas.
-- TODO(verify): King's College Criteria flowchart, the arterial lactate thresholds at 4 h and 12 h, and their source.
 
 ## 2026 — First Edition
 
