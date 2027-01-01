@@ -52,10 +52,17 @@
 - DKA glucose criterion: ≥ 200 mg/dL or known diabetes (was > 250). Euglycemic DKA: < 200 mg/dL (was < 200–250).
 - Bicarbonate: consider only if pH < 7.00 (was < 6.90). Basal insulin: at least 1–2 hours before stopping the infusion (was 2–4).
 - Resolution: the anion gap is no longer a criterion.
+- Ward admission and ED discharge criteria, here and in Appendix B, now use β-hydroxybutyrate instead of the anion gap: falling for the ward, < 0.6 mmol/L for discharge. The anion gap stays in the severity table.
 
 **Hemodialysis in toxic alcohol poisoning** — sources: EXTRIP, methanol (doi:10.1097/CCM.0000000000000708) and ethylene glycol (doi:10.1186/s13054-022-04227-2).
 - Level and osmolar gap thresholds now depend on the antidote given. Before: ≥ 50 mg/dL for both alcohols, or osmolar gap > 10, in every case.
 - Acidosis criteria are now separate for methanol and ethylene glycol (was pH < 7.25–7.30). Coma and seizures were added.
+
+**Canadian C-Spine Rule** — source: Stiell et al., JAMA 2001;286:1841.
+- Step 2: any one low-risk criterion allows neck rotation testing; imaging if none is present (was "If NO to any of these").
+
+**Needle decompression** — to match Section 10 of this book.
+- Section 03 minimum needle length: 7–8 cm (was 4.5–7 cm).
 
 **Hyperbaric oxygen in pregnancy** — source: CDC clinical guidance for carbon monoxide poisoning; the 15% figure is from secondary references.
 - Consult in all cases, especially COHb > 15%, symptoms, or fetal distress (was COHb > 15% only).
@@ -63,12 +70,9 @@
 ### To verify
 
 - TODO(verify): author review of the 38 new figures and their labels.
-- TODO(verify): needle length for chest decompression differs between Section 03 (4.5–7 cm) and Section 10 (≥ 7–8 cm).
-- TODO(verify): DKA severity table and disposition text still mention the anion gap.
 - TODO(verify): the redrawn acetaminophen nomogram uses the line stated in the book (150 µg/mL at 4 h), halving every 4 h; name its source.
 - TODO(verify): add gout/pseudogout comparison values from a source named by the author.
 - TODO(verify): name the source for the pediatric endotracheal tube size and depth formulas.
-- TODO(verify): Canadian C-Spine Rule flowchart, whether one low-risk criterion is enough to proceed to neck rotation (Stiell et al., JAMA 2001).
 - TODO(verify): King's College Criteria flowchart, the arterial lactate thresholds at 4 h and 12 h, and their source.
 
 ## 2026 — First Edition
