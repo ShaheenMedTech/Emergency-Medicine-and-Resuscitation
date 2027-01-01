@@ -16,8 +16,15 @@
 - Restored a missing closing bracket in the RUSH exam table.
 - Completed seven words or phrases that had been cut short to fit the text-drawn boxes, such as "reflx" to "reflex".
 - Retitled the heat stroke comparison table to "Exertional vs. Classic Heat Stroke", matching its columns.
-- Converted 20 of the 33 text-drawn flowcharts to Word tables, with their wording unchanged. The other 13 await author review.
-- No dose amounts, threshold values, or algorithm steps were changed.
+- Converted 29 of the 33 text-drawn flowcharts to Word tables. The other four (King's College Criteria, Adrenal Crisis, Thoracic Decompression, Canadian C-Spine Rule) await author review.
+- Clarified unclear branches in six of these flowcharts, as approved by the author:
+  - AMS / Coma: the screen step no longer asks "Normal?", so "Negative" and "Positive" are unambiguous.
+  - Cord Compression / CES: the MRI contraindication check now comes before imaging, with "Yes" and "No" branches.
+  - Acute Cholangitis: resuscitation and biliary decompression are labelled as concurrent.
+  - Scrotal Pain: absent flow (torsion) now leads to immediate surgical exploration, as stated elsewhere in the chapter.
+  - Toxic Alcohol: hemodialysis now reads "if indicated" and refers to the chapter's indications.
+  - Smoke Inhalation: cyanide and carbon monoxide toxicity are assessed together, with a reference to the chapter's HBO indications.
+- No dose amounts or threshold values were changed.
 
 ### To verify
 
