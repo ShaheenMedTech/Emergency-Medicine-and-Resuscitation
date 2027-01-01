@@ -29,6 +29,7 @@
 > - **IV N-acetylcysteine, Bag 3 (Section 07 of the PDF):** "1000 mL 5 Dextrose" should read "1000 mL **5%** Dextrose".
 > - **Pediatric endotracheal tube size and depth (Section 10):** the formulas are not readable. Use the [DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx) or your local reference.
 > - **Rumack-Matthew nomogram (Section 07 of the PDF):** the drawing is not usable for clinical decisions. Use a validated nomogram.
+> - **Superseded values:** potassium, dextrose, insulin, fluid and bicarbonate values for DKA / HHS, hemodialysis indications for toxic alcohols, and hyperbaric oxygen in pregnancy. Use the [DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx); see the [CHANGELOG](CHANGELOG.md).
 
 ---
 
