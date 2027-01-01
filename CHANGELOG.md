@@ -24,10 +24,29 @@
   - Scrotal Pain: absent flow (torsion) now leads to immediate surgical exploration, as stated elsewhere in the chapter.
   - Toxic Alcohol: hemodialysis now reads "if indicated" and refers to the chapter's indications.
   - Smoke Inhalation: cyanide and carbon monoxide toxicity are assessed together, with a reference to the chapter's HBO indications.
-- No dose amounts or threshold values were changed.
+- No dose amounts or threshold values were changed in the conversions above.
+
+### Clinical values updated (approved by the author, 2027-01-02)
+
+**DKA / HHS** — source: Umpierrez et al., *Hyperglycemic Crises in Adults With Diabetes: A Consensus Report*, 2024 (doi:10.1007/s00125-024-06183-8).
+- Insulin is withheld below K⁺ 3.5 mmol/L (was 3.3), also in Appendix A. KCl when low: 10–20 mEq/h (was 20–40). Potassium is added at 3.5–5.0 (was 3.3–5.2).
+- Dextrose 5–10% is added below 250 mg/dL (was 200 in DKA, 300 in HHS). Insulin is then reduced to 0.05 units/kg/h (was 0.02–0.05). Glucose target: about 200 mg/dL in DKA (was 150–200) and 200–250 in HHS (was 250–300).
+- Initial fluids: 500–1000 mL/h for 2–4 hours without cardiac or renal compromise (was 1000–1500 mL in the first hour).
+- DKA glucose criterion: ≥ 200 mg/dL or known diabetes (was > 250). Euglycemic DKA: < 200 mg/dL (was < 200–250).
+- Bicarbonate: consider only if pH < 7.00 (was < 6.90). Basal insulin: at least 1–2 hours before stopping the infusion (was 2–4).
+- Resolution: the anion gap is no longer a criterion.
+
+**Hemodialysis in toxic alcohol poisoning** — sources: EXTRIP, methanol (doi:10.1097/CCM.0000000000000708) and ethylene glycol (doi:10.1186/s13054-022-04227-2).
+- Level and osmolar gap thresholds now depend on the antidote given. Before: ≥ 50 mg/dL for both alcohols, or osmolar gap > 10, in every case.
+- Acidosis criteria are now separate for methanol and ethylene glycol (was pH < 7.25–7.30). Coma and seizures were added.
+
+**Hyperbaric oxygen in pregnancy** — source: CDC clinical guidance for carbon monoxide poisoning; the 15% figure is from secondary references.
+- Consult in all cases, especially COHb > 15%, symptoms, or fetal distress (was COHb > 15% only).
 
 ### To verify
 
+- TODO(verify): DKA corrected sodium, second form: "1.6 × (Glucose (mg/dL) - 100 / 100)" appears to need brackets around "Glucose - 100".
+- TODO(verify): DKA severity table and disposition text still mention the anion gap.
 - TODO(verify): redraw the Rumack-Matthew nomogram from a source named by the author.
 - TODO(verify): add gout/pseudogout comparison values from a source named by the author.
 - TODO(verify): name the source for the pediatric endotracheal tube size and depth formulas.
