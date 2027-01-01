@@ -1,6 +1,23 @@
 # Changelog
 
-## Unreleased — DOCX only (PDF not yet regenerated)
+## Unreleased — DOCX and PDF
+
+### New design and illustrations
+
+- New page design for the whole book: A4 pages, illustrated section title pages, section tabs on the page edge, color callouts for warnings, and clearer tables. The PDF is now exported from the DOCX, and both match.
+- Added 38 numbered figures: ECG tracings, anatomy, ultrasound signs, and treatment diagrams. The ECG and ultrasound images are schematic drawings.
+- Added an Illustration Credits page. The anatomical drawings are adapted from Servier Medical Art (CC BY 3.0) and DBCLS Togo Picture Gallery (CC BY 4.0).
+- Replaced the back cover inside the DOCX with `Cover/back-cover.png`, because text overlapped in the earlier one.
+- Converted the last four text-drawn flowcharts to Word tables: King's College Criteria, Adrenal Crisis, Thoracic Decompression, and Canadian C-Spine Rule.
+- The pathway boxes on seven section title pages are now live text instead of pictures, with the same wording.
+
+### Text corrections
+
+- Meningitis drug table (Section 04): rows from the CSF table had been merged into it. Removed these and a broken duplicate table. The chemoprophylaxis row now shows the three regimens and the indication that were already in the manuscript, in separate fragments.
+- DKA corrected sodium, second form: added the missing brackets, now 1.6 × ((Glucose − 100) / 100).
+- Thoracic Decompression: "Rapid scalp incision" corrected to "Rapid scalpel incision".
+
+### Earlier changes
 
 - Replaced the typed table of contents with an automatic one that matches the chapters and shows page numbers.
 - Moved the acetaminophen and salicylate chapter from Section 07 to Section 08, with its text unchanged.
@@ -16,7 +33,7 @@
 - Restored a missing closing bracket in the RUSH exam table.
 - Completed seven words or phrases that had been cut short to fit the text-drawn boxes, such as "reflx" to "reflex".
 - Retitled the heat stroke comparison table to "Exertional vs. Classic Heat Stroke", matching its columns.
-- Converted 29 of the 33 text-drawn flowcharts to Word tables. The other four (King's College Criteria, Adrenal Crisis, Thoracic Decompression, Canadian C-Spine Rule) await author review.
+- Converted 29 of the 33 text-drawn flowcharts to Word tables.
 - Clarified unclear branches in six of these flowcharts, as approved by the author:
   - AMS / Coma: the screen step no longer asks "Normal?", so "Negative" and "Positive" are unambiguous.
   - Cord Compression / CES: the MRI contraindication check now comes before imaging, with "Yes" and "No" branches.
@@ -45,9 +62,10 @@
 
 ### To verify
 
-- TODO(verify): DKA corrected sodium, second form: "1.6 × (Glucose (mg/dL) - 100 / 100)" appears to need brackets around "Glucose - 100".
+- TODO(verify): author review of the 38 new figures and their labels.
+- TODO(verify): needle length for chest decompression differs between Section 03 (4.5–7 cm) and Section 10 (≥ 7–8 cm).
 - TODO(verify): DKA severity table and disposition text still mention the anion gap.
-- TODO(verify): redraw the Rumack-Matthew nomogram from a source named by the author.
+- TODO(verify): the redrawn acetaminophen nomogram uses the line stated in the book (150 µg/mL at 4 h), halving every 4 h; name its source.
 - TODO(verify): add gout/pseudogout comparison values from a source named by the author.
 - TODO(verify): name the source for the pediatric endotracheal tube size and depth formulas.
 - TODO(verify): Canadian C-Spine Rule flowchart, whether one low-risk criterion is enough to proceed to neck rotation (Stiell et al., JAMA 2001).

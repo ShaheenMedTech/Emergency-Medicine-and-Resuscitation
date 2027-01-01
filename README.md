@@ -17,19 +17,12 @@
   <img src="https://img.shields.io/badge/Format-PDF%20%7C%20DOCX-16a34a" alt="Formats">
 </p>
 
-**[Download the PDF](PDF/Emergency_Medicine_and_Resuscitation.pdf)** (217 pages, 6.2 MB) • **[Editable DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx)** • **[Report an error](https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation/issues)**
+**[Download the PDF](PDF/Emergency_Medicine_and_Resuscitation.pdf)** (168 pages, 10.7 MB) • **[Editable DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx)** • **[Report an error](https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation/issues)**
 
 </div>
 
 > [!WARNING]
 > **Educational reference for trained clinicians.** It does not replace local protocols, specialist consultation, or clinical judgment. Verify every dose and procedure against current guidance before patient care. See the full [Disclaimer](#disclaimer).
-
-> [!IMPORTANT]
-> **Known errors in the current PDF.** A corrected PDF is in preparation. Until then:
-> - **IV N-acetylcysteine, Bag 3 (Section 07 of the PDF):** "1000 mL 5 Dextrose" should read "1000 mL **5%** Dextrose".
-> - **Pediatric endotracheal tube size and depth (Section 10):** the formulas are not readable. Use the [DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx) or your local reference.
-> - **Rumack-Matthew nomogram (Section 07 of the PDF):** the drawing is not usable for clinical decisions. Use a validated nomogram.
-> - **Superseded values:** potassium, dextrose, insulin, fluid and bicarbonate values for DKA / HHS, hemodialysis indications for toxic alcohols, and hyperbaric oxygen in pregnancy. Use the [DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx); see the [CHANGELOG](CHANGELOG.md).
 
 ---
 
@@ -69,7 +62,7 @@ Acute kidney injury, emergency dialysis indications, severe hyperkalemia, hypona
 DKA/HHS, thyroid storm, myxedema coma, and adrenal crisis.
 
 ### 08 — Toxicological Emergencies
-Acetaminophen and salicylate poisoning, sedative-hypnotic and opioid overdose, toxic alcohols and glycols, toxidromes, TCA cardiotoxicity, calcium-channel and beta-blocker toxicity, toxic gas inhalation, and cyanide poisoning. In the current PDF, acetaminophen and salicylate poisoning still appear in Section 07.
+Acetaminophen and salicylate poisoning, sedative-hypnotic and opioid overdose, toxic alcohols and glycols, toxidromes, TCA cardiotoxicity, calcium-channel and beta-blocker toxicity, toxic gas inhalation, and cyanide poisoning.
 
 ### 09 — Environmental & Thermal Emergencies
 Heat stroke, accidental hypothermia, drowning and submersion injury, electrical and lightning injuries, and blast-related emergencies.
@@ -146,6 +139,12 @@ The book refers by name to the following guidelines, trials, and decision rules:
 - **Renal, hepatobiliary, and infection:** KDIGO, Tokyo Guidelines, ATS/IDSA pneumonia severity criteria
 
 This edition does not include a full reference list. Except for ATLS, guideline editions are not stated, so check the current version of each source.
+
+---
+
+## Illustrations
+
+The book has 38 numbered figures. Anatomical drawings are adapted from [Servier Medical Art](https://smart.servier.com) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) and [DBCLS Togo Picture Gallery](https://togotv.dbcls.jp/en/pics.html) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), obtained through [Bioicons](https://bioicons.com). These drawings keep their original licenses. ECG and ultrasound images are schematic, not patient recordings.
 
 ---
 
