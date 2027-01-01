@@ -1,0 +1,53 @@
+site_name: Emergency Medicine & Resuscitation
+site_description: A rapid-access clinical reference for emergency medicine, resuscitation and trauma.
+site_author: Dr. Shaheen Salih Abdalaziz Ahmed
+site_url: https://shaheenmedtech.github.io/Emergency-Medicine-and-Resuscitation/
+repo_url: https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation
+repo_name: ShaheenMedTech/Emergency-Medicine-and-Resuscitation
+edit_uri: ""
+copyright: "© 2026 Dr. Shaheen Salih Abdalaziz Ahmed. All rights reserved. Educational reference; verify every dose against current guidance and local protocols."
+# Chapters, figures and the navigation are generated from the DOCX by
+# docx_to_site.py, which writes mkdocs.gen.yml. Do not edit generated files.
+docs_dir: docs
+theme:
+  name: material
+  language: en
+  font:
+    text: IBM Plex Sans
+    code: IBM Plex Mono
+  icon:
+    logo: material/heart-pulse
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tracking
+    - navigation.footer
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+extra_css:
+  - stylesheets/extra.css
+plugins:
+  - search
+  - glightbox
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+      toc_depth: 2

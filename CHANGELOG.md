@@ -4,6 +4,7 @@
 
 ### New design and illustrations
 
+- Added a [website version of the book](https://shaheenmedtech.github.io/Emergency-Medicine-and-Resuscitation/) with search, a dark mode and a phone layout. It is built from the DOCX and republished after every change to it.
 - New page design for the whole book: A4 pages, illustrated section title pages, section tabs on the page edge, color callouts for warnings, and clearer tables. The PDF is now exported from the DOCX, and both match.
 - Added 38 numbered figures: ECG tracings, anatomy, ultrasound signs, and treatment diagrams. The ECG and ultrasound images are schematic drawings.
 - Added an Illustration Credits page. The anatomical drawings are adapted from Servier Medical Art (CC BY 3.0) and DBCLS Togo Picture Gallery (CC BY 4.0).
