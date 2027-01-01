@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Format-PDF%20%7C%20DOCX-16a34a" alt="Formats">
 </p>
 
-**[Download the PDF](PDF/Emergency_Medicine_and_Resuscitation.pdf)** (168 pages, 10.7 MB) • **[Editable DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx)** • **[Report an error](https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation/issues)**
+**[Read online](https://shaheenmedtech.github.io/Emergency-Medicine-and-Resuscitation/)** • **[Download the PDF](PDF/Emergency_Medicine_and_Resuscitation.pdf)** (168 pages, 10.7 MB) • **[Editable DOCX](DOCX/Emergency_Medicine_and_Resuscitation.docx)** • **[Report an error](https://github.com/ShaheenMedTech/Emergency-Medicine-and-Resuscitation/issues)**
 
 </div>
 

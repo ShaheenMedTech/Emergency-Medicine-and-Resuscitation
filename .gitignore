@@ -3,3 +3,9 @@
 .~lock.*#
 .DS_Store
 Thumbs.db
+website/docs/book/
+website/docs/assets/figures/
+website/docs/index.md
+website/mkdocs.gen.yml
+website/site/
+__pycache__/
